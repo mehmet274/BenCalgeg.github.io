@@ -1,0 +1,236 @@
+body {
+  color: rgb(0, 0, 0);
+  background-color: #ffffff;
+  margin: 30px;
+
+}
+i {
+  font-size: 30px !important;
+  color: rgb(0, 0, 0);
+}
+.logo {
+  display: flex;
+  gap: 10px;
+}
+#sal {
+  margin: 0;
+  font-size: 25px;
+}
+.as {
+  flex-direction: column;
+  display: flex;
+  gap: 3px;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+#sa {
+  margin-top: 0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  display: flex;
+  gap: 5px;
+  color: rgb(0, 0, 0);
+}
+.nawbar {
+  display: flex;
+  gap: 20px;
+}
+.a {
+  display: flex;
+  gap: 500px;
+  justify-content: center;
+  align-items: center;
+}
+.nawbar a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+.b {
+  display: flex;
+  gap: 320px;
+}
+.yazi {
+  display: flex;
+  flex-direction: column;
+
+  color: #444444;
+}
+#ba {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  color: #111111;
+}
+#k {
+  color: #006699;
+   background-color: #f0f0f0;
+}
+#v {
+  color: #d62828;
+ 
+}
+.iletisim{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 20px;
+    margin-top: 170px;
+}
+.nawbar a:hover{
+  color: #d62828;
+}
+@media (max-width: 768px) {
+  body {
+    color: black;
+  }
+  i {
+    font-size: 20px !important;
+    color: black;
+  }
+  .logo {
+    display: flex;
+    gap: 5px;
+    margin-left: 1%;
+  }
+  #sal {
+    margin: 0;
+    font-size: 25px;
+  }
+  .as {
+    flex-direction: column;
+    display: flex;
+    gap: 3px;
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+  #sa {
+    margin-top: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    display: flex;
+    font-size: 13px;
+    color: black;
+  }
+  .a {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  .nawbar {
+    display: flex;
+    gap: 20px;
+  }
+  .b {
+    display: flex;
+    gap: 10px;
+  }
+}
+  @media  (min-width: 768px) and (max-width:1024px){
+
+  i {
+    font-size: 40px !important;
+    color: black;
+  }
+  .logo {
+    display: flex;
+    gap: 8px;
+  
+  }
+  #sal {
+    margin: 0;
+    font-size: 25px;
+  }
+  .as {
+    flex-direction: column;
+    display: flex;
+    gap: 3px;
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+  #sa {
+    margin-top: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    display: flex;
+    font-size: 13px;
+    color: black;
+  }
+  .a {
+    display: flex;
+    gap: 300px;
+    justify-content: center;
+    align-items: center;
+  }
+  .nawbar {
+    display: flex;
+    gap: 20px;
+  }
+  .b {
+    display: flex;
+    gap: 90px;
+  }
+  .iletisim{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 20px;
+
+}
+  }
+  @media  (min-width: 1400px) {
+i {
+  font-size: 30px !important;
+  color: black;
+}
+.logo {
+  display: flex;
+  gap: 10px;
+}
+#sal {
+  margin: 0;
+  font-size: 25px;
+}
+.as {
+  flex-direction: column;
+  display: flex;
+  gap: 3px;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+#sa {
+  margin-top: 0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  display: flex;
+  gap: 5px;
+  color: black;
+}
+.nawbar {
+  display: flex;
+  gap: 20px;
+}
+.a {
+  display: flex;
+  gap: 1000px;
+  justify-content: center;
+  align-items: center;
+}
+.nawbar a {
+  text-decoration: none;
+  color: black;
+}
+.b {
+  display: flex;
+  gap: 320px;
+}
+.bosluk {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+  }
